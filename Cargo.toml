@@ -1,0 +1,11 @@
+[package]
+name = "weight-patcher"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency GGUF neuron patcher (BF16 layer promotion + quiet-slot relocation) and llama.cpp LoRA GGUF exporter for .vlp weight patches."
+
+[[bin]]
+name = "weight-patcher"
+path = "src/main.rs"
+
+[dependencies]
